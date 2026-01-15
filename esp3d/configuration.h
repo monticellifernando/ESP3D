@@ -43,11 +43,11 @@
 * ESP Board  using ESP3D firmware
 *
 ************************************/
-// MCU=ESP32
+// MCU=ESP8266
 // ESP flash size=4MB
-// Form factor=Original (all pins)
-// Flash mode=qio
-// Has PSRAM=null
+// Form factor=ESP01 (8 pins)
+// Flash mode=dio
+// Reset method for upload=ck
 
 /************************************
 *
@@ -156,7 +156,7 @@
 
 // Model name
 // Modele name of device
-#define ESP_MODEL_NAME "ESP32"
+#define ESP_MODEL_NAME "ESP8266"
 
 // Model number
 // Modele number of device
@@ -186,24 +186,6 @@
 // LittleFS
 // Type of file system used by ESP3D to store files
 #define FILESYSTEM_FEATURE ESP_LITTLEFS_FILESYSTEM
-
-/************************************
-*
-* Remote access
-*
-* Remote filesystem access
-*
-************************************/
-
-// WebDav access
-// ESP3D Flash
-// Use WebDav to access to your filesystem
-#define WEBDAV_FEATURE FS_FLASH
-
-// FTP access
-// ESP3D Flash
-// Use FTP to access to your filesystem (1 connection only)
-#define FTP_FEATURE FS_FLASH
 
 /************************************
 *
