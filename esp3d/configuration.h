@@ -45,7 +45,7 @@
 ************************************/
 // MCU=ESP8266
 // ESP flash size=4MB
-// Form factor=ESP01 (8 pins)
+// Form factor=Original (all pins)
 // Flash mode=dio
 // Reset method for upload=ck
 
@@ -109,10 +109,6 @@
 // Use telnet server
 // Enable telnet light (raw tcp) communications
 #define TELNET_FEATURE 
-
-// Use Websocket server
-// Enable websocket communications
-#define WS_DATA_FEATURE 
 
 // Enable notifications
 // Allows to send notifications to the user
@@ -189,6 +185,27 @@
 
 /************************************
 *
+* SD filesystem
+*
+* Filesystem on SD card
+*
+************************************/
+
+// SD card connection
+// Only your ESP board is connected to SDCard
+// Does your system has SD card and how it is connected to your ESP3D
+#define SD_DEVICE_CONNECTION ESP_NOT_SHARED_SD
+
+// SD card library
+// SDFat 2 library required
+#define SD_DEVICE ESP_SDFAT2
+
+// Enable date/time on files
+// Set date/time on files using SNTP or last webui connection
+#define SD_TIMESTAMP_FEATURE 
+
+/************************************
+*
 * Update ESP3D
 *
 * Update ESP3D firmware
@@ -198,6 +215,10 @@
 // Enable Web Update
 // Update firmware using WebUI
 #define WEB_UPDATE_FEATURE 
+
+// Enable SD card Update
+// Update firmware and settings using file on SDCard
+#define SD_UPDATE_FEATURE 
 
 /************************************
 *
